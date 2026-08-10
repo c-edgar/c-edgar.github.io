@@ -3,12 +3,12 @@ project:
   output-dir: docs
 
 website:
-  title: "personal website"
+  title: "Charlotte Edgar"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - research.qmd
 
 format:
   html:

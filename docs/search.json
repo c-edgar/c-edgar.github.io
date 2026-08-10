@@ -1,16 +1,37 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "personal website",
+    "title": "Charlotte Edgar",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "PhD Student in Statistics\nImperial College London"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Charlotte Edgar",
+    "section": "Education",
+    "text": "Education"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "STAT"
+  },
+  {
+    "objectID": "research.html#current-courses",
+    "href": "research.html#current-courses",
+    "title": "Research",
+    "section": "",
+    "text": "STAT"
+  },
+  {
+    "objectID": "research.html#past-courses",
+    "href": "research.html#past-courses",
+    "title": "Research",
+    "section": "Past Courses",
+    "text": "Past Courses\n\nSTAT"
   }
 ]

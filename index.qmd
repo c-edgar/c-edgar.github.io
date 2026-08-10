@@ -1,11 +1,16 @@
 ---
-title: "personal website"
+title: "Charlotte Edgar"
+about: 
+  template: jolla
+  image: images/old headshot.jpg
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/c-edgar
 ---
 
-This is a Quarto website.
+*PhD Student in Statistics*
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Imperial College London
 
-```{r}
-1 + 1
-```
+## Education
