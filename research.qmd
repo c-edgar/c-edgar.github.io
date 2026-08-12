@@ -2,10 +2,14 @@
 title: "Research"
 ---
 
-## Current Courses
+## Papers
 
--   STAT 
+1.  Edgar, C. and Battey, H. S. (2026). [On inferential equivalence classes of causal models.](https://arxiv.org/abs/2608.08327) arXiv:2608.08327.
 
-## Past Courses
+2.  Battey, H. S. and Edgar, C. (2026). [Treatment effect: a critique.](https://arxiv.org/abs/2601.15467) arXiv:2601.15467.
 
--   STAT
+## Conferences
+
+#### On inferential equivalence classes of causal models.
+
+Royal Statistical Society International Conference \| Bournemouth, September 7 - 10th

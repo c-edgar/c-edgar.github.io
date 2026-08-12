@@ -1,0 +1,26 @@
+---
+title: "Teaching"
+---
+
+## Current Courses
+
+
+
+## Past Courses
+
+### Imperial College London
+
+MATH70078 Fundamentals of Statistical Inference | 2025
+
+MATH40005 Probability and Statistics | 2024/25 and 2025/26
+
+### University of British Columbia
+
+STAT 301 Statistical Modelling for Data Science | 2023
+
+STAT 251 Elementary Statistics | 2022 - 2024
+
+STAT 200 Elementary Statistics for Applications | 2022
+
+
+

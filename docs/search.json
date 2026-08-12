@@ -4,34 +4,34 @@
     "href": "index.html",
     "title": "Charlotte Edgar",
     "section": "",
-    "text": "PhD Student in Statistics\nImperial College London"
+    "text": "PhD Student in Statistics\nImperial College London | 2024 - Present\n\nEducation\nMSc in Statistics, The University of British Columbia | 2024\nBSc Biology and Mathematics, McMaster University | 2022\n\n\nPapers\n\nEdgar, C. and Battey, H. S. (2026). On inferential equivalence classes of causal models. arXiv:2608.08327.\nBattey, H. S. and Edgar, C. (2026). Treatment effect: a critique. arXiv:2601.15467.\n\n\n\nTeaching\n\nPast Courses\nImperial College London:\n\nMATH70078 Fundamentals of Statistical Inference | 2025\nMATH40005 Probability and Statistics | 2024/25 and 2025/26\n\nUniversity of British Columbia:\n\nSTAT 301 Statistical Modelling for Data Science | 2023\nSTAT 251 Elementary Statistics | 2022 - 2024\nSTAT 200 Elementary Statistics for Applications | 2022\n\n\n\n\nTalks\n\nOn inferential equivalence classes of causal models.\nRoyal Statistical Society International Conference | Bournemouth, September 7 - 10th"
   },
   {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Charlotte Edgar",
-    "section": "Education",
-    "text": "Education"
+    "objectID": "teaching.html#past-courses",
+    "href": "teaching.html#past-courses",
+    "title": "Teaching",
+    "section": "Past Courses",
+    "text": "Past Courses\n\nImperial College London\nMATH70078 Fundamentals of Statistical Inference | 2025\nMATH40005 Probability and Statistics | 2024/25 and 2025/26\n\n\nUniversity of British Columbia\nSTAT 301 Statistical Modelling for Data Science | 2023\nSTAT 251 Elementary Statistics | 2022 - 2024\nSTAT 200 Elementary Statistics for Applications | 2022"
   },
   {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "STAT"
+    "text": "Edgar, C. and Battey, H. S. (2026). On inferential equivalence classes of causal models. arXiv:2608.08327.\nBattey, H. S. and Edgar, C. (2026). Treatment effect: a critique. arXiv:2601.15467."
   },
   {
-    "objectID": "research.html#current-courses",
-    "href": "research.html#current-courses",
+    "objectID": "research.html#papers",
+    "href": "research.html#papers",
     "title": "Research",
     "section": "",
-    "text": "STAT"
+    "text": "Edgar, C. and Battey, H. S. (2026). On inferential equivalence classes of causal models. arXiv:2608.08327.\nBattey, H. S. and Edgar, C. (2026). Treatment effect: a critique. arXiv:2601.15467."
   },
   {
-    "objectID": "research.html#past-courses",
-    "href": "research.html#past-courses",
+    "objectID": "research.html#conferences",
+    "href": "research.html#conferences",
     "title": "Research",
-    "section": "Past Courses",
-    "text": "Past Courses\n\nSTAT"
+    "section": "Conferences",
+    "text": "Conferences\n\nOn inferential equivalence classes of causal models.\nRoyal Statistical Society International Conference | Bournemouth, September 7 - 10th"
   }
 ]

@@ -1,16 +1,47 @@
 ---
 title: "Charlotte Edgar"
 about: 
-  template: jolla
+  template: solana
   image: images/old headshot.jpg
-  links:
-    - icon: github
-      text: Github
-      href: https://github.com/c-edgar
+linestretch: 1.0
 ---
 
 *PhD Student in Statistics*
 
-Imperial College London
+Imperial College London \| 2024 - Present
 
-## Education
+### Education
+
+MSc in Statistics, The University of British Columbia \| 2024
+
+BSc Biology and Mathematics, McMaster University \| 2022
+
+### Papers
+
+1.  Edgar, C. and Battey, H. S. (2026). [On inferential equivalence classes of causal models.](https://arxiv.org/abs/2608.08327) arXiv:2608.08327.
+
+2.  Battey, H. S. and Edgar, C. (2026). [Treatment effect: a critique.](https://arxiv.org/abs/2601.15467) arXiv:2601.15467.
+
+### Teaching
+
+#### Past Courses
+
+Imperial College London:
+
+-   MATH70078 Fundamentals of Statistical Inference \| 2025
+
+-   MATH40005 Probability and Statistics \| 2024/25 and 2025/26
+
+University of British Columbia:
+
+-   STAT 301 Statistical Modelling for Data Science \| 2023
+
+-   STAT 251 Elementary Statistics \| 2022 - 2024
+
+-   STAT 200 Elementary Statistics for Applications \| 2022
+
+### Talks
+
+#### On inferential equivalence classes of causal models.
+
+Royal Statistical Society International Conference \| Bournemouth, September 7 - 10th

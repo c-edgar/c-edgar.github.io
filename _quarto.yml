@@ -4,11 +4,6 @@ project:
 
 website:
   title: "Charlotte Edgar"
-  navbar:
-    left:
-      - href: index.qmd
-        text: Home
-      - research.qmd
 
 format:
   html:
