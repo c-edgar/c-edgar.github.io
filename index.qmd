@@ -3,18 +3,18 @@ title: "Charlotte Edgar"
 about: 
   template: solana
   image: images/old headshot.jpg
-linestretch: 1.0
 ---
 
-*PhD Student in Statistics*
-
+*PhD Student in Statistics*\
 Imperial College London \| 2024 - Present
 
+I am a PhD student working under the supervision of [Heather Battey](https://www.ma.imperial.ac.uk/~hbattey/) focusing on statistical modeling and causation. I am particularly interested in the foundations of statistical inference, how they shape our understanding of causality and exploring how these ideas extend to genetics.
+
 ### Education
-
-MSc in Statistics, The University of British Columbia \| 2024
-
+::: {.tight-spacing}
+MSc in Statistics, The University of British Columbia \| 2024 \
 BSc Biology and Mathematics, McMaster University \| 2022
+:::
 
 ### Papers
 
@@ -28,20 +28,16 @@ BSc Biology and Mathematics, McMaster University \| 2022
 
 Imperial College London:
 
--   MATH70078 Fundamentals of Statistical Inference \| 2025
-
--   MATH40005 Probability and Statistics \| 2024/25 and 2025/26
+-   MATH70078 Fundamentals of Statistical Inference \| 2025\
+-   MATH40005 Probability and Statistics \| 2024/25 and 2025/26\
 
 University of British Columbia:
 
--   STAT 301 Statistical Modelling for Data Science \| 2023
-
--   STAT 251 Elementary Statistics \| 2022 - 2024
-
+-   STAT 301 Statistical Modelling for Data Science \| 2023\
+-   STAT 251 Elementary Statistics \| 2022 - 2024\
 -   STAT 200 Elementary Statistics for Applications \| 2022
 
 ### Talks
 
-#### On inferential equivalence classes of causal models.
-
-Royal Statistical Society International Conference \| Bournemouth, September 7 - 10th
+Royal Statistical Society International Conference, Bournemouth \| September 7 - 10th\
+*On inferential equivalence classes of causal models.*

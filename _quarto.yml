@@ -4,7 +4,7 @@ project:
 
 website:
   title: "Charlotte Edgar"
-
+  
 format:
   html:
     theme:
@@ -12,6 +12,8 @@ format:
       - brand
     css: styles.css
     toc: true
+    fontsize: 11pt
+    mainfont: "Helvetica"
 
 
 
