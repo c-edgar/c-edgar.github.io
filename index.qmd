@@ -21,7 +21,7 @@ MSc in Statistics, The University of British Columbia \| 2024\
 BSc Biology and Mathematics, McMaster University \| 2022
 :::
 
-### Papers
+### Publications and arXiv preprints
 
 1.  Edgar, C. and Battey, H. S. (2026). [On inferential equivalence classes of causal models.](https://arxiv.org/abs/2608.08327) arXiv:2608.08327.
 
