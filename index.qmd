@@ -1,6 +1,7 @@
 ---
 title: "Charlotte Edgar"
 about: 
+  id: hero-heading
   template: solana
   image: images/me.jpg
   links:
@@ -9,7 +10,7 @@ about:
       href: "mailto:cje24@ic.ac.uk"
 ---
 
-:::{#heading}
+:::{#hero-heading}
 ***PhD Student in Statistics*****\
 Imperial College London \| 2024 - Present**
 
