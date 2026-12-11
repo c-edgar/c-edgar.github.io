@@ -13,6 +13,7 @@ about:
 :::{#hero-heading}
 ***PhD Student in Statistics***
 Imperial College London \| 2024 - Present**
+:::
 
 I am a PhD student working under the supervision of [Heather Battey](https://www.ma.imperial.ac.uk/~hbattey/) focusing on statistical modeling and causation. I am particularly interested in the foundations of statistical inference, how they shape our understanding of causality and exploring how these ideas extend to genetics.
 
@@ -22,7 +23,7 @@ I am a PhD student working under the supervision of [Heather Battey](https://www
 MSc in Statistics, The University of British Columbia \| 2024\
 BSc Biology and Mathematics, McMaster University \| 2022
 
-:::
+
 ### Publications and arXiv preprints
 
 1.  Edgar, C. and Battey, H. S. (2026). [On inferential equivalence classes of causal models.](https://arxiv.org/abs/2608.08327) arXiv:2608.08327.
