@@ -48,5 +48,8 @@ The University of British Columbia:
 
 ### Talks
 
-Royal Statistical Society International Conference, Bournemouth \| September 7 - 10th\
+Royal Statistical Society Advances in Causal Inference for Healthcare and Society Workshop, Imperial College \| December 11th\
 *On inferential equivalence classes of causal models.*
+
+Royal Statistical Society International Conference, Bournemouth \| September 7 - 10th\
+*Confidence sets of causal models.*
