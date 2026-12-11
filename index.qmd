@@ -11,7 +11,7 @@ about:
 ---
 
 ::: {#hero-heading}
-***PhD Student in Statistics***\ 
+***PhD Student in Statistics***
 
 Imperial College London \| 2024 - Present
 
@@ -20,6 +20,7 @@ I am a PhD student working under the supervision of [Heather Battey](https://www
 
 I also am co-lead of the [Imperial Women's PhD Network](https://www.imperial.ac.uk/early-career-researcher-institute/networks-events-and-funds/staff-and-student-networks/imperial-womens-phd-network/).
 :::
+
 ### Education
 
 MSc in Statistics, The University of British Columbia \| 2024\
@@ -48,8 +49,8 @@ The University of British Columbia:
 
 ### Talks
 
-Royal Statistical Society Advances in Causal Inference for Healthcare and Society Workshop, Imperial College \| December 11th\
+RSS Advances in Causal Inference for Healthcare and Society Workshop, Imperial College \| December 11th\
 *On inferential equivalence classes of causal models.*
 
-Royal Statistical Society International Conference, Bournemouth \| September 7 - 10th\
+RSS International Conference, Bournemouth \| September 7 - 10th\
 *Confidence sets of causal models.*
