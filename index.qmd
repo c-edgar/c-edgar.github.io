@@ -11,17 +11,16 @@ about:
 ---
 
 :::{#hero-heading}
-***PhD Student in Statistics*****\
+***PhD Student in Statistics***
 Imperial College London \| 2024 - Present**
 
 I am a PhD student working under the supervision of [Heather Battey](https://www.ma.imperial.ac.uk/~hbattey/) focusing on statistical modeling and causation. I am particularly interested in the foundations of statistical inference, how they shape our understanding of causality and exploring how these ideas extend to genetics.
 
 ### Education
 
-::: tight-spacing
+
 MSc in Statistics, The University of British Columbia \| 2024\
 BSc Biology and Mathematics, McMaster University \| 2022
-:::
 
 :::
 ### Publications and arXiv preprints
