@@ -10,19 +10,20 @@ about:
       href: "mailto:cje24@ic.ac.uk"
 ---
 
-:::{#hero-heading}
-***PhD Student in Statistics***
-Imperial College London \| 2024 - Present**
-:::
+::: {#hero-heading}
+***PhD Student in Statistics***\ 
+
+Imperial College London \| 2024 - Present
+
 
 I am a PhD student working under the supervision of [Heather Battey](https://www.ma.imperial.ac.uk/~hbattey/) focusing on statistical modeling and causation. I am particularly interested in the foundations of statistical inference, how they shape our understanding of causality and exploring how these ideas extend to genetics.
 
+I also am co-lead of the [Imperial Women's PhD Network](https://www.imperial.ac.uk/early-career-researcher-institute/networks-events-and-funds/staff-and-student-networks/imperial-womens-phd-network/).
+:::
 ### Education
-
 
 MSc in Statistics, The University of British Columbia \| 2024\
 BSc Biology and Mathematics, McMaster University \| 2022
-
 
 ### Publications and arXiv preprints
 
