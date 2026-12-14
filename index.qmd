@@ -32,6 +32,14 @@ BSc Biology and Mathematics, McMaster University \| 2022
 
 2.  Battey, H. S. and Edgar, C. (2026). [Treatment effect: a critique.](https://arxiv.org/abs/2601.15467) arXiv:2601.15467.
 
+### Talks
+
+RSS Advances in Causal Inference for Healthcare and Society Workshop, Imperial College \| December 11th\
+*On inferential equivalence classes of causal models.*
+
+RSS International Conference, Bournemouth \| September 7 - 10th\
+*Confidence sets of causal models.*
+
 ### Teaching
 
 Graduate Teaching Assistant
@@ -47,12 +55,6 @@ The University of British Columbia:
 -   STAT 251 Elementary Statistics \| 2022 - 2024
 -   STAT 200 Elementary Statistics for Applications \| 2022
 
-### Talks
 
-RSS Advances in Causal Inference for Healthcare and Society Workshop, Imperial College \| December 11th\
-*On inferential equivalence classes of causal models.*
-
-RSS International Conference, Bournemouth \| September 7 - 10th\
-*Confidence sets of causal models.*
 
 
