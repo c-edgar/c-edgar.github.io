@@ -7,25 +7,3 @@ body {
   line-height: 1.5;
 }
 
-@media (max-width: 991.98px) {
-  .quarto-about-solana .about-entity {
-    flex-direction: row !important;      /* text and image side by side */
-    align-items: flex-start !important;
-    text-align: left !important;
-  }
-
-  .quarto-about-solana .about-contents,
-  .quarto-about-solana .about-contents * {
-    text-align: left !important;
-  }
-
-  .quarto-about-solana .about-links {
-    justify-content: flex-start !important;
-  }
-
-  .quarto-about-solana .about-image {
-    width: 35% !important;               /* shrink so the text has room */
-    max-width: 150px;
-    margin: 0 0 0 1em !important;
-  }
-}
